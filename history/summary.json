@@ -116,10 +116,10 @@
     "slug": "wise-report3",
     "status": "down",
     "uptime": "98.10%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.70%",
-    "uptimeYear": "93.48%",
+    "uptimeDay": "95.81%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "96.56%",
+    "uptimeYear": "93.47%",
     "time": 1037,
     "timeDay": 0,
     "timeWeek": 906,
@@ -164,7 +164,7 @@
       "2026-09-04": 1376,
       "2026-11-16": 155,
       "2026-11-15": 1290,
-      "2026-12-11": 0
+      "2026-12-11": 60
     }
   }
 ]
